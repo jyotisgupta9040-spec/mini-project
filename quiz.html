@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body style="text-align:center">
+        <h2>Quiz App</h2>
+        <p id="question"></p>
+        <button onclick="checkAnswer('a')">HTML</button>
+        <button onclick="checkAnswer('b')">CSS</button>
+        <button onclick="checkAnswer('c')">JAVASCRIPT</button>
+        <p id="score"></p>
+        <script>
+            let score=0;
+            document.getElementById("question").innerText="Which language is used for web structure?";
+            function checkAnswer(ans){
+                if(ans=='a')score++;
+                document.getElementById("score").innerText="Score: "+score;
+            }
+        </script>
+    </body>
+</html>
